@@ -1,0 +1,50 @@
+{
+  "name": "steam-nexus-duanju-mcp",
+  "version": "1.0.0",
+  "description": "MCP Server for real-time Steam Store (AI disclosures, 2026 reviews, regional prices), Nexus Mods (mods, files, creator links), and China Short Drama / AI Micro-Drama (Hongguo / Duanju 584k+ catalog) data via RapidAPI.",
+  "type": "module",
+  "bin": {
+    "steam-nexus-duanju-mcp": "./bin/server.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./bin/server.js",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "steam",
+    "nexusmods",
+    "short-drama",
+    "duanju",
+    "hongguo",
+    "ai-micro-drama",
+    "rapidapi",
+    "claude",
+    "cursor",
+    "gaming-data"
+  ],
+  "author": "lan (lzzky / lanyu0704)",
+  "license": "MIT",
+  "homepage": "https://github.com/lzzky/steam-nexus-duanju-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lzzky/steam-nexus-duanju-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lzzky/steam-nexus-duanju-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^4.6.7"
+  }
+}
